@@ -1,0 +1,12 @@
+# 忽略模型文件
+*.om
+# 忽略json文件
+*.json
+#忽略data目录
+data/
+#忽略model目录
+model/
+#忽略build目录
+build/
+#忽略run目录
+run/
